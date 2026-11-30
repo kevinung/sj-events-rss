@@ -1,0 +1,110 @@
+import fs from "node:fs/promises";
+import axios from "axios";
+
+const API_URL =
+  "https://api.vibemap.com/v0.3/search/events?boundary=downtown-san-jose&list=events-downtown-san-jose&page=1&page_size=20&is_approved=true";
+
+const FALLBACK_LINK = "https://sjdowntown.com/dtsj-events/";
+const MAX_ITEMS = 20;
+
+function escapeCdata(value = "") {
+  return String(value).replaceAll("]]>", "]]]]><![CDATA[>");
+}
+
+function escapeXmlText(value = "") {
+  return String(value)
+    .replaceAll("&", "&")
+    .replaceAll("<", "<")
+    .replaceAll(">", ">")
+    .replaceAll('"', """)
+    .replaceAll("'", "'");
+}
+
+function formatPubDate(rawDate) {
+  if (!rawDate) return new Date().toUTCString();
+  const parsed = new Date(rawDate);
+  return Number.isNaN(parsed.getTime())
+    ? new Date().toUTCString()
+    : parsed.toUTCString();
+}
+
+async function main() {
+  const response = await axios.get(API_URL, {
+    timeout: 10000,
+    headers: {
+      "User-Agent":
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      Accept: "application/json, text/plain, */*",
+      Referer: "https://sjdowntown.com/",
+      Origin: "https://sjdowntown.com",
+    },
+  });
+
+  const data = response.data;
+  const features = Array.isArray(data?.results?.features)
+    ? data.results.features
+    : [];
+
+  let itemsXml = "";
+  let eventCount = 0;
+
+  for (const feature of features) {
+    if (eventCount >= MAX_ITEMS) break;
+
+    const event = feature?.properties || feature || {};
+    const title = event.title || event.name || "Untitled Event";
+    const link =
+      event.website ||
+      event.url ||
+      (event.slug
+        ? `https://sjdowntown.com/event/${event.slug}`
+        : FALLBACK_LINK);
+    const guid = feature?.id || event.id || link;
+
+    const rawDate = event.start_date || event.date || event.startDate;
+    const pubDate = formatPubDate(rawDate);
+
+    const descriptionText = event.description || event.summary || "";
+    const venueName =
+      event.venue_name || (event.venue && event.venue.name) || "";
+    const address =
+      event.address || (event.venue && event.venue.address) || "";
+
+    const locationInfo =
+      venueName || address
+        ? `Location: ${venueName} ${address ? `(${address})` : ""} <br> `
+        : "";
+
+    const fullDescription = `${locationInfo} <br> ${descriptionText}`;
+
+    itemsXml += `
+      <item>
+        <title><![CDATA[${escapeCdata(title)}]]></title>
+        <link>${escapeXmlText(link)}</link>
+        <guid isPermaLink="false"><![CDATA[${escapeCdata(guid)}]]></guid>
+        <pubDate>${escapeXmlText(pubDate)}</pubDate>
+        <description><![CDATA[${escapeCdata(fullDescription)}]]></description>
+      </item>`;
+
+    eventCount++;
+  }
+
+  const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>San Jose Downtown Events (Vibemap API)</title>
+    <link>${escapeXmlText(FALLBACK_LINK)}</link>
+    <description>Consolidated events feed from Vibemap search endpoint</description>
+    <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>${itemsXml}
+  </channel>
+</rss>
+`;
+
+  await fs.writeFile("rss.xml", rssXml, "utf8");
+  console.log(`Generated rss.xml with ${eventCount} events.`);
+}
+
+main().catch((err) => {
+  console.error("Failed to build RSS feed:", err.message);
+  process.exit(1);
+});
