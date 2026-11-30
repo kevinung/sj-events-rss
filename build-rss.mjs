@@ -1,5 +1,4 @@
 import fs from "node:fs/promises";
-import axios from "axios";
 
 const API_URL =
   "https://api.vibemap.com/v0.3/search/events?boundary=downtown-san-jose&list=events-downtown-san-jose&page=1&page_size=20&is_approved=true";
@@ -29,18 +28,31 @@ function formatPubDate(rawDate) {
 }
 
 async function main() {
-  const response = await axios.get(API_URL, {
-    timeout: 10000,
-    headers: {
-      "User-Agent":
-        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-      Accept: "application/json, text/plain, */*",
-      Referer: "https://sjdowntown.com/",
-      Origin: "https://sjdowntown.com",
-    },
-  });
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), 10000);
 
-  const data = response.data;
+  let data;
+  try {
+    const response = await fetch(API_URL, {
+      signal: controller.signal,
+      headers: {
+        "User-Agent":
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        Accept: "application/json, text/plain, */*",
+        Referer: "https://sjdowntown.com/",
+        Origin: "https://sjdowntown.com",
+      },
+    });
+
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status} ${response.statusText}`);
+    }
+
+    data = await response.json();
+  } finally {
+    clearTimeout(timeoutId);
+  }
+
   const features = Array.isArray(data?.results?.features)
     ? data.results.features
     : [];
