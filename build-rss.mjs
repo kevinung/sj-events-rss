@@ -6,6 +6,7 @@ const API_URL =
 const FALLBACK_LINK = "https://sjdowntown.com/dtsj-events/";
 const MAX_ITEMS = 20;
 const DOUBLE_QUOTE = String.fromCharCode(34);
+const XML_QUOTE_ENTITY = String.fromCharCode(38) + "quot;";
 
 function escapeCdata(value = "") {
   return String(value).replaceAll("]]>", "]]]]><![CDATA[>");
@@ -16,7 +17,7 @@ function escapeXmlText(value = "") {
     .replaceAll("&", "&")
     .replaceAll("<", "<")
     .replaceAll(">", ">")
-    .replaceAll(DOUBLE_QUOTE, """)
+    .replaceAll(DOUBLE_QUOTE, XML_QUOTE_ENTITY)
     .replaceAll("'", "'");
 }
 
