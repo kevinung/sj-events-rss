@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 
 const API_URL =
-  "https://api.vibemap.com/v0.3/search/events?boundary=downtown-san-jose&list=events-downtown-san-jose&page=1&page_size=20&is_approved=true";
+  "https://api.vibemap.com/v0.3/search/events?boundary=downtown-san-jose&list=events-downtown-san-jose&page=1&page_size=50&is_approved=true";
 
 const FALLBACK_LINK = "https://sjdowntown.com/dtsj-events/";
 const MAX_ITEMS = 20;
@@ -21,12 +21,37 @@ function escapeXmlText(value = "") {
     .replaceAll("'", "'");
 }
 
-function formatPubDate(rawDate) {
-  if (!rawDate) return new Date().toUTCString();
+function parseEventDate(rawDate) {
+  if (!rawDate) return null;
   const parsed = new Date(rawDate);
-  return Number.isNaN(parsed.getTime())
-    ? new Date().toUTCString()
-    : parsed.toUTCString();
+  return Number.isNaN(parsed.getTime()) ? null : parsed;
+}
+
+function isPastEvent(event, nowMs) {
+  const endCandidate =
+    event.end_date || event.endDate || event.start_date || event.startDate || event.date;
+  const endDate = parseEventDate(endCandidate);
+  if (!endDate) return false;
+  return endDate.getTime() < nowMs;
+}
+
+function formatPubDate(rawDate) {
+  const parsed = parseEventDate(rawDate);
+  return parsed ? parsed.toUTCString() : new Date().toUTCString();
+}
+
+function formatEventDate(rawDate) {
+  const parsed = parseEventDate(rawDate);
+  if (!parsed) return "";
+  return parsed.toLocaleString("en-US", {
+    timeZone: "America/Los_Angeles",
+    weekday: "short",
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    hour: "numeric",
+    minute: "2-digit",
+  });
 }
 
 async function main() {
@@ -59,6 +84,7 @@ async function main() {
     ? data.results.features
     : [];
 
+  const nowMs = Date.now();
   let itemsXml = "";
   let eventCount = 0;
 
@@ -66,6 +92,8 @@ async function main() {
     if (eventCount >= MAX_ITEMS) break;
 
     const event = feature?.properties || feature || {};
+    if (isPastEvent(event, nowMs)) continue;
+
     const title = event.title || event.name || "Untitled Event";
     const link =
       event.website ||
@@ -77,6 +105,8 @@ async function main() {
 
     const rawDate = event.start_date || event.date || event.startDate;
     const pubDate = formatPubDate(rawDate);
+    const formattedDate = formatEventDate(rawDate);
+    const dateInfo = formattedDate ? `Date: ${formattedDate} <br> ` : "";
 
     const descriptionText = event.description || event.summary || "";
     const venueName =
@@ -89,7 +119,7 @@ async function main() {
         ? `Location: ${venueName} ${address ? `(${address})` : ""} <br> `
         : "";
 
-    const fullDescription = `${locationInfo} <br> ${descriptionText}`;
+    const fullDescription = `${dateInfo}${locationInfo} <br> ${descriptionText}`;
 
     itemsXml += `
       <item>
@@ -115,7 +145,7 @@ async function main() {
 `;
 
   await fs.writeFile("rss.xml", rssXml, "utf8");
-  console.log(`Generated rss.xml with ${eventCount} events.`);
+  console.log(`Generated rss.xml with ${eventCount} upcoming events.`);
 }
 
 main().catch((err) => {
