@@ -106,7 +106,7 @@ async function main() {
     const rawDate = event.start_date || event.date || event.startDate;
     const pubDate = formatPubDate(rawDate);
     const formattedDate = formatEventDate(rawDate);
-    const dateInfo = formattedDate ? `<strong>Date:</strong> ${formattedDate} <br> ` : "";
+    const dateInfo = formattedDate ? `Start Date: ${formattedDate} <br> ` : "";
 
     const descriptionText = event.description || event.summary || "";
     const venueName =
