@@ -4,7 +4,7 @@
     <title>San Jose Downtown Events (Vibemap API)</title>
     <link>https://sjdowntown.com/dtsj-events/</link>
     <description>Consolidated events feed from Vibemap search endpoint</description>
-    <lastBuildDate>Thu, 10 Dec 2026 14:31:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:12:58 GMT</lastBuildDate>
       <item>
         <title><![CDATA[San Jose Holiday Lights 2026]]></title>
         <link>https://www.sanjoseholidaylights.com/</link>
@@ -83,6 +83,13 @@ Courtesy the artist and Catharine Clark Gallery, San Francisco</p>]]></descripti
         <description><![CDATA[Start Date: Thu, Nov 26, 2026, 4:00 PM <br> <strong>Location:</strong>  (80 S Market St, San Jose, CA 95113) <br>  <br> <p>The façade of St. Joseph Cathedral Basilica will again be illuminated with projection mapping nightly, starting Friday and running through Jan. 3.</p>]]></description>
       </item>
       <item>
+        <title><![CDATA[Winter Wonderland]]></title>
+        <link>https://sjdowntown.com/event/winter-wonderland-6</link>
+        <guid isPermaLink="false"><![CDATA[cf55ab27-28af-4560-9715-701c91355b9f]]></guid>
+        <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+        <description><![CDATA[Start Date: Thu, Nov 26, 2026, 4:00 PM <br> <strong>Location:</strong>  (101 Paseo de San Antonio, San Jose, CA 95113, USA) <br>  <br> <p>San Jose's Winter Wonderland is a festive family-friendly holiday carnival along Paseo de San Antonio in downtown San Jose, located directly across the street from Christmas In The Park and the Plaza de San Jose. Bring your family and loved ones out for a fun night of holiday carnival rides, games and amusement!</p>]]></description>
+      </item>
+      <item>
         <title><![CDATA[Free Photos with Santa at Christmas in the Park]]></title>
         <link>https://christmasinthepark.com/events</link>
         <guid isPermaLink="false"><![CDATA[bc7e9ba1-7ff9-4069-8cd7-7d9b916426c2]]></guid>
@@ -127,72 +134,63 @@ For an online discount code, email store@sjmusart.org. To apply for a member dis
         <title><![CDATA[$9 Before 9pm]]></title>
         <link>https://www.nomikaisj.com/events</link>
         <guid isPermaLink="false"><![CDATA[63b41d90-4256-4468-ae8e-0db7868a7d94]]></guid>
-        <pubDate>Thu, 10 Dec 2026 16:30:00 GMT</pubDate>
-        <description><![CDATA[Start Date: Thu, Dec 10, 2026, 8:30 AM <br> <strong>Location:</strong>  (48 South 1st Street, San Jose, CA, 95113) <br>  <br> <p>All Signature Cocktails · All Draft Beers · All Mocktails — just $9 before 9 p.m.</p>
+        <pubDate>Fri, 11 Dec 2026 16:30:00 GMT</pubDate>
+        <description><![CDATA[Start Date: Fri, Dec 11, 2026, 8:30 AM <br> <strong>Location:</strong>  (48 South 1st Street, San Jose, CA, 95113) <br>  <br> <p>All Signature Cocktails · All Draft Beers · All Mocktails — just $9 before 9 p.m.</p>
 <p>Plus: 20% off all Starters & Wine before 9 p.m.</p>]]></description>
       </item>
       <item>
-        <title><![CDATA[Free Play Thursdays]]></title>
-        <link>http://www.sjminiboss.com/</link>
-        <guid isPermaLink="false"><![CDATA[673d83dd-b426-458c-9d21-9d54e769a522]]></guid>
-        <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
-        <description><![CDATA[Start Date: Thu, Dec 10, 2026, 9:00 AM <br> <strong>Location:</strong>  (52 E Santa Clara, San Jose, CA, USA) <br>  <br> Bringing nostalgic 90s vibes to Downtown San Jose, MINIBOSS is an energetic arcade bar that seamlessly blends retro gaming with a modern culinary experience. Attendees can look forward to playing a diverse selection of classic arcade games while enjoying a curated menu of inventive craft cocktails and delicious food. This lively destination offers the perfect social atmosphere for anyone looking to experience a unique night out defined by nostalgic entertainment and high-quality refreshments.]]></description>
-      </item>
-      <item>
-        <title><![CDATA[BYOCraft - A Cozy Evening of Creativity & Community!]]></title>
-        <link>https://www.eventbrite.com/e/byocraft-a-cozy-evening-of-creativity-community-registration-2005054471900</link>
-        <guid isPermaLink="false"><![CDATA[29dbda72-4ab8-4451-9566-62a948855478]]></guid>
-        <pubDate>Thu, 10 Dec 2026 18:00:00 GMT</pubDate>
-        <description><![CDATA[Start Date: Thu, Dec 10, 2026, 10:00 AM <br> <strong>Location:</strong>  (420 First Street, San Jose, CA) <br>  <br> <p>Craft, sip, and socialize at The Guildhouse! Bring your own project or grab a craft kit—creative fun for all skill levels! ✨</p>]]></description>
-      </item>
-      <item>
-        <title><![CDATA[San Jose Gay, Bi, Trans, & Queer+ Speed Dating]]></title>
-        <link>https://www.eventbrite.com/e/san-jose-gay-bi-trans-queer-speed-dating-tickets-2004139284550</link>
-        <guid isPermaLink="false"><![CDATA[1423cd12-b50f-4434-ac56-e0f82e7927f1]]></guid>
-        <pubDate>Thu, 10 Dec 2026 18:30:00 GMT</pubDate>
-        <description><![CDATA[Start Date: Thu, Dec 10, 2026, 10:30 AM <br> <strong>Location:</strong>  (261 North 2nd Street, San Jose, CA) <br>  <br> <p>Join Bay Area Gay, Bi, Trans & Queer+ singles at our San Jose Speed Dating event for authentic conversation and fun connections!</p>]]></description>
-      </item>
-      <item>
-        <title><![CDATA[Game Night]]></title>
+        <title><![CDATA[Live DJs]]></title>
         <link>http://www.nomikaisj.com/</link>
-        <guid isPermaLink="false"><![CDATA[90f90308-1b5e-4ab3-b2f5-5bd678b5a169]]></guid>
-        <pubDate>Thu, 10 Dec 2026 18:30:00 GMT</pubDate>
-        <description><![CDATA[Start Date: Thu, Dec 10, 2026, 10:30 AM <br> <strong>Location:</strong>  (48 South 1st Street San Jose CA) <br>  <br> <p>Board Games available or Bring Your Own for Game Night!</p>]]></description>
+        <guid isPermaLink="false"><![CDATA[a961bb20-9c6a-499a-9ef8-38ad13e33f4e]]></guid>
+        <pubDate>Fri, 11 Dec 2026 18:30:00 GMT</pubDate>
+        <description><![CDATA[Start Date: Fri, Dec 11, 2026, 10:30 AM <br> <strong>Location:</strong>  (48 South 1st Street San Jose CA) <br>  <br> Live DJs playing on Friday and Saturday nights.]]></description>
       </item>
       <item>
-        <title><![CDATA[Creativitea Monthly Open Mic]]></title>
-        <link>https://www.eventbrite.com/e/creativitea-monthly-open-mic-tickets-1992664336672</link>
-        <guid isPermaLink="false"><![CDATA[30e43006-2bd2-4ddf-9270-72b428c46d02]]></guid>
-        <pubDate>Thu, 10 Dec 2026 19:00:00 GMT</pubDate>
-        <description><![CDATA[Start Date: Thu, Dec 10, 2026, 11:00 AM <br> <strong>Location:</strong>  (38 S. 2nd Street, San Jose, CA) <br>  <br> <p>Chopsticks Alley presents an Open Mic night for Asian artists of all genres to display their diverse talents!</p>]]></description>
+        <title><![CDATA[Come From Away]]></title>
+        <link>https://www.sanjose.org/theaters/events/come-away</link>
+        <guid isPermaLink="false"><![CDATA[510b5a61-7a7b-4cc4-b8cb-cf7af64c5a26]]></guid>
+        <pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate>
+        <description><![CDATA[Start Date: Fri, Dec 11, 2026, 11:00 AM <br> <strong>Location:</strong>  (271 South Market Street, San Jose, CA 95113) <br>  <br> <p>Children's Musical Theater San Jose (CMT San Jose) presents Come From Away, a true story of compassion and unity set in the days following September 11, 2001, when 38 planes were diverted to the small town of Gander, Newfoundland. The musical follows the town's residents as they welcome nearly 7,000 stranded passengers from around the world, transforming a moment of crisis into an unforgettable testament to kindness and human connection. Featuring a fast-paced, folk-infused score and a tightly woven ensemble of characters, the production captures both the heartbreak of that week and the extraordinary generosity that emerged from it. This performance is part of CMT San Jose's Marquee series, featuring a cast of CMT alumni and emerging artists from the Bay Area and beyond. Now in its 59th season, CMT San Jose is one of the region's premier youth performing arts organizations, offering training and performance opportunities to thousands of young artists each year. CMT San Jose trains and educates today's youth through musical theater to set and achieve high artistic and personal goals, and to inspire them to become exemplary artists, patrons and citizens of tomorrow. The organization is dedicated to fostering creativity and a lifelong love of the performing arts in a supportive and inclusive environment.</p>]]></description>
       </item>
       <item>
-        <title><![CDATA[Grand Kyiv Ballet Presents The Nutcracker: Symphony of Lights]]></title>
-        <link>https://hammertheatre.vbotickets.com/event/Grand_Kyiv_Ballet_Presents_The_Nutcracker_Symphony_of_Lights/184502</link>
-        <guid isPermaLink="false"><![CDATA[6ebf2b2b-840a-49f0-8680-800aac113b2a]]></guid>
-        <pubDate>Thu, 10 Dec 2026 19:00:00 GMT</pubDate>
-        <description><![CDATA[Start Date: Thu, Dec 10, 2026, 11:00 AM <br> <strong>Location:</strong>  (101  Paseo De San Antonio Walk, San Jose, CA 95113) <br>  <br> <p>"The Nutcracker: Symphony of Lights" is the landmark event of the upcoming season, a reimagining of one of the world's best-loved holiday stories as a captivating visual journey. Set to Tchaikovsky's famous score, the production brings together world-class performers and glowing costumes that turn the classic tale into a story of wonder and transformation, told through light, movement, and sound.</p>
-<p>More than a performance, it is a full immersion in which each scene emerges like a living work of art and holiday tradition meets bold contemporary design. No knowledge of ballet is needed: audiences of all ages, from first-time visitors to lifelong fans, will find a legend reborn with dazzling spectacle and emotional depth. Tickets are now on sale, and early booking is recommended for the best seats.</p>
-<p>Use promo code CHRISTMAS20 when booking online.</p>]]></description>
+        <title><![CDATA[In the Christmas Mood with the Glenn Miller Orchestra]]></title>
+        <link>https://tickets.tsjticketing.org/shop/tickets/series/glennmillerorchestra</link>
+        <guid isPermaLink="false"><![CDATA[af2c2108-62bf-4168-81ab-f8114508d5ec]]></guid>
+        <pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate>
+        <description><![CDATA[Start Date: Fri, Dec 11, 2026, 11:00 AM <br> <strong>Location:</strong>  (135 San Carlos St., San Jose, CA 95113) <br>  <br> <p>Glenn Miller Orchestra brings the Christmas mood!</p>
+<p>You are invited to this spectacular new holiday show as the legendary Glenn Miller Orchestra rolls out their timeless hits, also putting a twist on favorite songs of the holiday season.</p>
+<p>“Home for the Holidays”, “Rudolph the Red-Nosed Reindeer”, “White Christmas”, “Jingle Bells” and “I’ll be Home for Christmas” are only some of the classics arranged and performed as only the Glenn Miller Orchestra can. They promise to keep you on your toes with all-time favorites like “Chattanooga-Choo Choo”, “Moonlight Serenade”, “In the Mood” and “Pennsylvania 6-5000”.</p>
+<p>In the Christmas Mood features over 18 musicians and singers performing the songs everyone remembers and the ones people look forward to at the happiest time of the year. An evening filled with the warmth of the holidays and the legendary sound of the world’s greatest orchestra makes the perfect gift for music lovers of all ages!</p>]]></description>
       </item>
       <item>
-        <title><![CDATA[EL Vez]]></title>
-        <link>https://www.ticketweb.com/event/el-vez-the-ritz-tickets/14384834</link>
-        <guid isPermaLink="false"><![CDATA[973aa0b4-4aaf-4214-8f37-a33705b2801d]]></guid>
-        <pubDate>Thu, 10 Dec 2026 19:00:00 GMT</pubDate>
-        <description><![CDATA[Start Date: Thu, Dec 10, 2026, 11:00 AM <br> <strong>Location:</strong>  (400 S 1st Street, San Jose, CA 95113) <br>  <br> The Ritz is San Jose's premiere nightclub in the historic SOFA (South of First Street) district. Featuring some of the best local and national touring acts.]]></description>
+        <title><![CDATA[Sharks vs Kings]]></title>
+        <link>https://www.sapcenter.com/events/detail/sharks-vs-kings-27</link>
+        <guid isPermaLink="false"><![CDATA[bf26547f-ae18-4a30-b87f-385102a1df10]]></guid>
+        <pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate>
+        <description><![CDATA[Start Date: Fri, Dec 11, 2026, 11:00 AM <br> <strong>Location:</strong>  (525 W Santa Clara, San Jose, California 95113 US) <br>  <br> <p>Get ready for an electrifying night of hockey as the San Jose Sharks take on the Los Angeles Kings at the SAP Center in the heart of San Jose, California! This thrilling matchup promises to deliver all the excitement and intensity that fans crave, with the arena buzzing with energy and anticipation. Whether you're a die-hard Sharks supporter or just looking for a fun night out, the atmosphere at the SAP Center will have you on the edge of your seat as the teams battle it out on the ice.<br><br>Join fellow fans for an unforgettable experience at the San Jose Sharks vs. Los Angeles Kings - San Jose event, where camaraderie and team spirit fill the air. With every goal, hit, and save, you'll feel the adrenaline rush and the roar of the crowd. Don’t miss your chance to be part of this action-packed evening—secure your tickets now and get ready to cheer on your favorite team!</p>]]></description>
       </item>
       <item>
-        <title><![CDATA[Salsa Dance Night]]></title>
-        <link>https://www.eventbrite.com/e/salsa-dance-night-at-courage-anyone-tickets-1990740103238</link>
-        <guid isPermaLink="false"><![CDATA[0069496e-9c55-46c7-8a07-9b5eb7dd19a1]]></guid>
-        <pubDate>Thu, 10 Dec 2026 19:30:00 GMT</pubDate>
-        <description><![CDATA[Start Date: Thu, Dec 10, 2026, 11:30 AM <br> <strong>Location:</strong>  (399 South 1st Street, San Jose, CA) <br>  <br> <p>Get ready to shake your hips, learn some smooth salsa moves, &amp; sip on tasty cocktails all night long! Join us for a fun night of dancing!</p>
-
-
-
-
-<p>It's Courage Anyone's monthly Salsa Dance night on the second story bar in the SoFa District in Downtown San Jose. It's the perfect escape to get away and be with a dance community who want to expand, learn and improve their Salsa dance skills. Start the night off with a curated specialty cocktail and socialize with the dancers. Then with the help from our instructors at Get Down Studios, they will teach you some new techinques and dance moves before heading into our Salsa Social Dance hour. Bring your partner or some friends and let's create a magical night of dancing at Courage Anyone.</p>]]></description>
+        <title><![CDATA[The Slackers]]></title>
+        <link>https://theritzsanjose.com/</link>
+        <guid isPermaLink="false"><![CDATA[ab566129-faf0-4658-9987-ab581d4115af]]></guid>
+        <pubDate>Fri, 11 Dec 2026 19:00:34 GMT</pubDate>
+        <description><![CDATA[Start Date: Fri, Dec 11, 2026, 11:00 AM <br> <strong>Location:</strong>  (San Jose, CA) <br>  <br> THE SLACKERS
+Doors: 7:00PM // All Ages // $31 Advance – $36 Day-of-Show
+Advance Ticket Sales End One Hour Before Doors]]></description>
+      </item>
+      <item>
+        <title><![CDATA[Zoltan Kaszas: Worldwide Tour]]></title>
+        <link>https://improv.com/sanjose/event/zoltan+kaszas%3a+worldwide%28ish%29+tour/14884633</link>
+        <guid isPermaLink="false"><![CDATA[5d708b1a-8503-457e-963d-273ed787cc88]]></guid>
+        <pubDate>Fri, 11 Dec 2026 19:15:00 GMT</pubDate>
+        <description><![CDATA[Start Date: Fri, Dec 11, 2026, 11:15 AM <br> <strong>Location:</strong>  (San Jose, CA) <br>  <br> Zoltan Kaszas is a Hungarian-born, award-winning stand-up comedian known for his sharp, observational humor. Kaszas, who The Atlantic called a “breakout star,” has been featured on several SiriusXM comedy channels, Laughs on Fox, Netflix Is a Joke, Scotland’s Fringe Festival and headlines comedy clubs and theaters across the country. It was his riff on why cats are better than dogs that brought viral fame, racking up over 68 million views with The Guardian’s (UK) calling it one of the “ten funniest things I’ve seen on the Internet.” Kaszas has two Dry Bar standup specials and four independent standup specials on YouTube: Modern Male, White Lies, Honorary Jones and his most recent, London Fog.]]></description>
+      </item>
+      <item>
+        <title><![CDATA[The 1940s Radio Hour]]></title>
+        <link>https://cltc.org/event/radio-hour/</link>
+        <guid isPermaLink="false"><![CDATA[36e5c8fb-34e4-4e9b-90a7-67f224e98a43]]></guid>
+        <pubDate>Fri, 11 Dec 2026 20:00:00 GMT</pubDate>
+        <description><![CDATA[Start Date: Fri, Dec 11, 2026, 12:00 PM <br> <strong>Location:</strong>  (529 S 2nd St,  San Jose,, CA, 95112) <br>  <br> <p>City Lights Theater Company presents The 1940s Radio Hour, a theatrical production designed to transport audiences to the golden age of radio. This event prioritizes accessibility, offering specific performances with ASL interpreters, designated mask-required dates, and "Pay What You Can" options for broader community engagement.</p>]]></description>
       </item>
   </channel>
 </rss>
